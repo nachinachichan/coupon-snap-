@@ -106,7 +106,7 @@ export default function ScanPage() {
   }
 
   return (
-    <div className="relative flex min-h-full flex-col bg-black">
+    <div className="relative flex h-dvh flex-col bg-black">
       {/* カメラプレビュー */}
       <div className="relative flex-1 overflow-hidden">
         <video
